@@ -256,7 +256,7 @@ This prevents hallucinations and keeps conversation tightly scoped to the accoun
 
 📄 6. PDF Generation Architecture
 -------
-  •The backend uses ReportLab in single-column layout (stable formatting).
+  •The backend uses ReportLab in single-column layout i.e stable formatting.
   
   •The PDF pipeline:
 
